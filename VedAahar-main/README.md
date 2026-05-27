@@ -339,5 +339,5 @@ VedAahar – Ayurvedic Meal Recommendation System
 
 ---
 
-## Author
-<b>NIRAJ DOIPHODE
+
+
