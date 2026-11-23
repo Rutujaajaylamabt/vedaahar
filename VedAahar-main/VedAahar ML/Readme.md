@@ -180,4 +180,4 @@ python main.py
 
 ## 👨‍💻 Author
 
-**Niraj Doiphode**
+**Rutuja Lambat**
